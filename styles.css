@@ -221,7 +221,7 @@ h1 {
 .experience-number { margin: 6px 0 0; color: #9a8e72; }
 .experience-main h3 { font-size: 23px; }
 .experience-main > p { margin: 2px 0 0; color: #435767; font-size: 14px; }
-.role-type { display: inline-block; margin-left: 7px; padding: 1px 7px; border: 1px solid var(--line); border-radius: 20px; color: var(--muted); font-size: 10px; }
+.role-type { display: inline-block; margin-left: 7px; padding: 1px 7px; border: 1px solid var(--line); border-radius: 20px; color: var(--muted); font-size: 0.875rem; }
 .experience-detail { color: var(--muted); font-size: 12px; text-align: right; }
 .experience-detail p { margin: 3px 0; }
 
