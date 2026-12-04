@@ -29,8 +29,6 @@ body.dark-theme {
 .dark-theme .eyebrow,
 .dark-theme .entry-main > p { color: var(--muted); }
 .dark-theme .intro { color: #d4d2c6; }
-.dark-theme .contact-line { color: var(--muted); }
-.dark-theme .contact-line a,
 .dark-theme .research-meta,
 .dark-theme .section-index,
 .dark-theme .site-footer a { color: var(--blue); }

@@ -44,8 +44,21 @@ main,
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px 24px;
+  padding-block: 12px;
   border-bottom: 1px solid var(--line);
 }
+
+.header-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 18px;
+  color: var(--blue);
+  font-size: 14px;
+}
+.header-links a { text-decoration: none; overflow-wrap: anywhere; }
+.header-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 .identity {
   display: inline-flex;
@@ -67,7 +80,6 @@ main,
   text-decoration: none;
   text-transform: uppercase;
 }
-.theme-switch:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 .hero {
   position: relative;
@@ -131,15 +143,9 @@ h1 {
 .contact-line {
   position: relative;
   z-index: 1;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 9px;
-  align-items: center;
   color: var(--muted);
   font-size: 12px;
 }
-.contact-line a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-.contact-separator { color: var(--yellow); }
 
 .orbit-decoration {
   position: absolute;
@@ -233,7 +239,7 @@ h1 {
 
 @media (max-width: 760px) {
   .site-header, main, .site-footer { width: min(100% - 42px, 600px); }
-  .site-header { min-height: 78px; }
+  .site-header { min-height: 78px; flex-wrap: wrap; }
   .identity { gap: 8px; font-size: 16px; }
   .atom-mark { width: 30px; height: 30px; }
   .hero { min-height: 420px; padding: 77px clamp(20px, 5vw, 32px) 59px; }
